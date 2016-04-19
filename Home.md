@@ -16,6 +16,6 @@
 ## 类库设计
 [云端核心类和接口目录](https://github.com/ghlgzmb/CP4Cloud/wiki/%E4%BA%91%E7%AB%AF%E6%A0%B8%E5%BF%83%E7%B1%BB%E5%92%8C%E6%8E%A5%E5%8F%A3%E7%9A%84%E7%9B%AE%E5%BD%95)
 ## 数据库设计
-[云端数据库目录](https://github.com/ghlgzmb/CP4Cloud/wiki/%E4%BA%91%E7%AB%AFAPI%E7%9B%AE%E5%BD%95)
+[云端数据库目录](https://github.com/ghlgzmb/CP4Cloud/wiki/%E4%BA%91%E7%AB%AF%E6%95%B0%E6%8D%AE%E5%BA%93%E7%9B%AE%E5%BD%95)
 ## API设计 
 [云端API目录](https://github.com/ghlgzmb/CP4Cloud/wiki/%E4%BA%91%E7%AB%AFAPI%E7%9B%AE%E5%BD%95)
