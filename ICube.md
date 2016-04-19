@@ -12,7 +12,7 @@ com.viridisio.cp4cloud.core.cube
     公有    [string]    读/写    云端物件唯一标识
 ### Type
     公有    [CubeType]    读/写    Cube的类型
-### Description    string    读/写    Cube的描述
+### Description
     公有    [string]    读/写    Cube的描述
 ### Owner
     公有    [User]    读/写    Cube的创建者
