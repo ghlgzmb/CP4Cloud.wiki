@@ -2,7 +2,7 @@
 本接口是所有Cube的接口，其中定义了一个Cube必须有的字段
 
 ## 包：
-com.viridisio.cp4cloud.core.cube
+Com.Viridisio.Cp4cloud.Core.Cube
 
 ## 继承于：
 无
